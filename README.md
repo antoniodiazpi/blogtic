@@ -4,7 +4,11 @@
 
 Esta es la bitácora de BlogTIC, su cuaderno de apoyo en abierto: una selección de sus guías, comparativas y análisis más útiles, ordenada por lo que de verdad necesita una pequeña empresa. Si buscas por dónde empezar a digitalizar tu negocio, empieza aquí. 🧭
 
-> Web del repositorio: [blogtic.pages.dev](https://blogtic.pages.dev/) · Medio: [blogtic.es](https://blogtic.es/) · Editora: [TrailSEO](https://trailseo.com/)
+> Web de la bitácora: [blogtic.pages.dev](https://blogtic.pages.dev/) · [Blog](https://blogtic.pages.dev/blog/) · [Visibilidad en IA](https://blogtic.pages.dev/visibilidad-ia/) · [Publicidad](https://blogtic.pages.dev/publicidad/) · [Red editorial](https://blogtic.pages.dev/red-editorial/) · [Sobre mí](https://blogtic.pages.dev/sobre-mi/)
+>
+> Medio: [blogtic.es](https://blogtic.es/) · Editora: [TrailSEO](https://trailseo.com/)
+>
+> La web se genera con `python3 tools/build.py`.
 
 ---
 
