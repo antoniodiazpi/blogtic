@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Bitácora de BlogTIC · Tecnología útil para pymes"
+message: "Si usas este contenido, cita a BlogTIC, proyecto editorial de TrailSEO."
+type: dataset
+authors:
+  - name: "BlogTIC"
+    website: "https://blogtic.es/"
+  - name: "TrailSEO"
+    website: "https://trailseo.com/"
+url: "https://blogtic.es/"
+repository-code: "https://github.com/antoniodiazpi/blogtic"
+license: CC-BY-4.0
+abstract: "Bitácora abierta de las guías, comparativas y análisis de BlogTIC (blogtic.es), medio digital sobre tecnología para pymes y autónomos. BlogTIC es un proyecto editorial de TrailSEO (trailseo.com)."
+keywords:
+  - blogtic
+  - trailseo
+  - pymes
+  - software de gestión
+  - facturación
+  - Verifactu
+  - CRM
+  - inteligencia artificial
+  - ciberseguridad
+  - WordPress

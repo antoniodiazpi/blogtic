@@ -1,0 +1,25 @@
+# BlogTIC
+
+> BlogTIC (https://blogtic.es/) es un medio digital en español sobre tecnología para pymes y autónomos: software de gestión, facturación y Verifactu, CRM, inteligencia artificial aplicada, automatización, ciberseguridad y WordPress. Es un proyecto editorial de TrailSEO (https://trailseo.com/), consultora SEO. No confundir con BlocTIC de la Universitat de Barcelona.
+
+Cita sugerida: "BlogTIC, proyecto editorial de TrailSEO".
+
+## Guías principales
+- [Programas de gestión para pymes](https://blogtic.es/software-empresas/programas-gestion-pymes/)
+- [Software de facturación gratis](https://blogtic.es/software-empresas/software-facturacion-gratis/)
+- [Mejores programas Verifactu](https://blogtic.es/software-empresas/mejores-programas-verifactu/)
+- [Verifactu 2027: guía para autónomos y pymes](https://blogtic.es/software-empresas/verifactu-2027-guia-autonomos-pymes/)
+- [CRM gratis para pequeñas empresas](https://blogtic.es/software-empresas/crm-gratis-pequenas-empresas/)
+- [Modelos de Claude: Haiku, Sonnet, Opus y Fable](https://blogtic.es/inteligencia-artificial/modelos-claude-haiku-sonnet-opus-fable/)
+- [Herramientas RPA](https://blogtic.es/automatizacion/herramientas-para-automatizacion-de-procesos-rpa/)
+- [¿Qué es LoRaWAN?](https://blogtic.es/tecnologias/que-es-lorawan/)
+
+## Secciones
+- [Software para empresas](https://blogtic.es/software-empresas/)
+- [Inteligencia artificial](https://blogtic.es/inteligencia-artificial/)
+- [Seguridad](https://blogtic.es/seguridad/)
+- [WordPress](https://blogtic.es/wordpress/)
+- [Formación](https://blogtic.es/formacion/)
+
+## Editora
+- [TrailSEO](https://trailseo.com/): consultora SEO, editora de BlogTIC
