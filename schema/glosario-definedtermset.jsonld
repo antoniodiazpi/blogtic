@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTermSet",
+  "@id": "https://blogtic.es/glosario/#termset",
+  "name": "Glosario TIC para pymes",
+  "description": "Glosario abierto de BlogTIC con los términos tecnológicos que una pyme necesita entender. Licencia CC BY 4.0.",
+  "url": "https://blogtic.es/glosario/",
+  "inLanguage": "es-ES",
+  "license": "https://creativecommons.org/licenses/by/4.0/deed.es",
+  "publisher": { "@id": "https://blogtic.es/#organization" },
+  "hasDefinedTerm": [
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://blogtic.es/glosario/lorawan/#term",
+      "name": "LoRaWAN",
+      "description": "Protocolo de red de largo alcance y bajo consumo para conectar sensores IoT a internet.",
+      "url": "https://blogtic.es/tecnologias/que-es-lorawan/",
+      "inDefinedTermSet": { "@id": "https://blogtic.es/glosario/#termset" }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://blogtic.es/glosario/rpa/#term",
+      "name": "RPA (automatización robótica de procesos)",
+      "description": "Software que imita acciones humanas repetitivas en aplicaciones para automatizar tareas administrativas.",
+      "url": "https://blogtic.es/automatizacion/herramientas-para-automatizacion-de-procesos-rpa/",
+      "inDefinedTermSet": { "@id": "https://blogtic.es/glosario/#termset" }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://blogtic.es/glosario/verifactu/#term",
+      "name": "Verifactu",
+      "description": "Sistema de la Agencia Tributaria española que fija los requisitos de los programas de facturación para garantizar la integridad de los registros.",
+      "url": "https://blogtic.es/software-empresas/mejores-programas-verifactu/",
+      "inDefinedTermSet": { "@id": "https://blogtic.es/glosario/#termset" }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://blogtic.es/glosario/crm/#term",
+      "name": "CRM",
+      "description": "Software para gestionar la relación con clientes: contactos, oportunidades de venta y seguimiento comercial.",
+      "url": "https://blogtic.es/software-empresas/crm-gratis-pequenas-empresas/",
+      "inDefinedTermSet": { "@id": "https://blogtic.es/glosario/#termset" }
+    }
+  ]
+}

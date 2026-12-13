@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "{{URL_ARTICULO}}#article",
+  "headline": "{{TITULO_MAX_110_CARACTERES}}",
+  "description": "{{META_DESCRIPCION}}",
+  "url": "{{URL_ARTICULO}}",
+  "image": ["{{URL_IMAGEN_16x9}}", "{{URL_IMAGEN_4x3}}", "{{URL_IMAGEN_1x1}}"],
+  "datePublished": "{{AAAA-MM-DDTHH:MM:SS+01:00}}",
+  "dateModified": "{{AAAA-MM-DDTHH:MM:SS+01:00}}",
+  "inLanguage": "es-ES",
+  "author": { "@id": "https://blogtic.es/#editor" },
+  "publisher": { "@id": "https://blogtic.es/#organization" },
+  "sourceOrganization": { "@id": "https://trailseo.com/#organization" },
+  "isPartOf": { "@id": "https://blogtic.es/#website" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "{{URL_ARTICULO}}" },
+  "articleSection": "{{CATEGORIA_HUB}}",
+  "about": [
+    { "@type": "Thing", "name": "{{ENTIDAD_PRINCIPAL}}", "sameAs": "{{URL_WIKIPEDIA_O_WIKIDATA}}" }
+  ],
+  "mentions": [
+    { "@type": "SoftwareApplication", "name": "{{SOFTWARE_MENCIONADO}}", "applicationCategory": "BusinessApplication", "url": "{{URL_OFICIAL_SOFTWARE}}" }
+  ],
+  "citation": ["{{URL_FUENTE_1}}"],
+  "_comentario": "Usar NewsArticle para actualidad, TechArticle para guías y Article + ItemList para comparativas. Borrar esta clave al publicar."
+}
